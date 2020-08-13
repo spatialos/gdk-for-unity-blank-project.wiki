@@ -1,1 +1,1 @@
-Click [here](/tutorial_assets.unitypackage) to download a unity package containing all the assets you'll need to complete the blank project tutorial.
+Click [here](https://github.com/spatialos/gdk-for-unity-blank-project/wiki/tutorial_assets.unitypackage) to download a unity package containing all the assets you'll need to complete the blank project tutorial.
